@@ -1,0 +1,13 @@
+# EXEMPLO LOCAL — não substitui a configuração pessoal do Codex.
+# Este arquivo é apenas referência; NÃO copie segredos para o repositório.
+
+[mcp_servers.pluggy-docs]
+url = "https://mcp.pluggy.ai/mcp"
+
+[mcp_servers.plaid]
+command = "uvx"
+args = ["mcp-server-plaid"]
+
+# Defina PLAID_CLIENT_ID e PLAID_SECRET na configuração local do Codex.
+# A alternativa documentada no README oficial da Plaid usa args:
+# args = ["mcp-server-plaid", "--client-id", "SEU_CLIENT_ID_SANDBOX", "--secret", "SEU_SECRET_SANDBOX"]

@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source": "demo-local",
+    "mode": "demo",
+    "generatedAt": "2026-11-30T12:00:00-03:00",
+    "institution": "Instituição fictícia — conjunto demonstrativo",
+    "note": "Dados ilustrativos criados para demonstrar a interface. Não foram obtidos da Plaid, da Pluggy ou de uma instituição financeira. Substitua este arquivo por uma exportação real do Plaid Sandbox antes de apresentar a integração como testada."
+  },
+  "accounts": [
+    {
+      "id": "demo-checking-001",
+      "name": "Everyday Checking",
+      "officialName": "Conta corrente demonstrativa",
+      "type": "depository",
+      "subtype": "checking",
+      "mask": "0001",
+      "current": 2210.5,
+      "available": 2080.5,
+      "currency": "USD",
+      "isLiability": false
+    },
+    {
+      "id": "demo-savings-002",
+      "name": "Growth Savings",
+      "officialName": "Poupança demonstrativa",
+      "type": "depository",
+      "subtype": "savings",
+      "mask": "0002",
+      "current": 4500,
+      "available": 4500,
+      "currency": "USD",
+      "isLiability": false
+    },
+    {
+      "id": "demo-credit-003",
+      "name": "Everyday Rewards Card",
+      "officialName": "Cartão de crédito demonstrativo",
+      "type": "credit",
+      "subtype": "credit card",
+      "mask": "4242",
+      "current": 685.9,
+      "available": 4314.1,
+      "limit": 5000,
+      "currency": "USD",
+      "isLiability": true
+    }
+  ],
+  "transactions": [
+    { "id": "d-tx-001", "accountId": "demo-credit-003", "name": "Electronics Market", "merchant": "Electronics Market", "amount": 599, "date": "2026-11-28", "category": "Eletrônicos", "pending": false, "currency": "USD" },
+    { "id": "d-tx-002", "accountId": "demo-checking-001", "name": "Whole Foods Market", "merchant": "Whole Foods", "amount": 68.45, "date": "2026-11-26", "category": "Mercado", "pending": false, "currency": "USD" },
+    { "id": "d-tx-003", "accountId": "demo-credit-003", "name": "Netflix", "merchant": "Netflix", "amount": 15.99, "date": "2026-11-23", "category": "Assinaturas", "pending": false, "currency": "USD" },
+    { "id": "d-tx-004", "accountId": "demo-checking-001", "name": "Uber Trip", "merchant": "Uber", "amount": 22.3, "date": "2026-11-22", "category": "Transporte", "pending": false, "currency": "USD" },
+    { "id": "d-tx-005", "accountId": "demo-checking-001", "name": "ACME Payroll", "merchant": "ACME Payroll", "amount": -2450, "date": "2026-11-20", "category": "Renda", "pending": false, "currency": "USD" },
+    { "id": "d-tx-006", "accountId": "demo-credit-003", "name": "Amazon Marketplace", "merchant": "Amazon", "amount": 129.9, "date": "2026-11-17", "category": "Compras", "pending": false, "currency": "USD" },
+    { "id": "d-tx-007", "accountId": "demo-checking-001", "name": "Apartment Rent", "merchant": "Apartment Rent", "amount": 1200, "date": "2026-11-15", "category": "Moradia", "pending": false, "currency": "USD" },
+    { "id": "d-tx-008", "accountId": "demo-checking-001", "name": "City Pharmacy", "merchant": "City Pharmacy", "amount": 32, "date": "2026-11-12", "category": "Saúde", "pending": false, "currency": "USD" },
+    { "id": "d-tx-009", "accountId": "demo-credit-003", "name": "iCloud Storage", "merchant": "Apple", "amount": 2.99, "date": "2026-11-10", "category": "Assinaturas", "pending": false, "currency": "USD" },
+    { "id": "d-tx-010", "accountId": "demo-checking-001", "name": "Coffee Shop", "merchant": "Coffee Shop", "amount": 8.8, "date": "2026-11-08", "category": "Alimentação fora", "pending": false, "currency": "USD" },
+    { "id": "d-tx-011", "accountId": "demo-checking-001", "name": "Credit Card Payment", "merchant": "Card Payment", "amount": -350, "date": "2026-11-05", "category": "Transferência", "pending": false, "currency": "USD" },
+    { "id": "d-tx-012", "accountId": "demo-checking-001", "name": "Grocery Store", "merchant": "Grocery Store", "amount": 85, "date": "2026-10-31", "category": "Mercado", "pending": false, "currency": "USD" },
+    { "id": "d-tx-013", "accountId": "demo-credit-003", "name": "Consumer Electronics", "merchant": "Consumer Electronics", "amount": 249, "date": "2026-10-28", "category": "Eletrônicos", "pending": false, "currency": "USD" },
+    { "id": "d-tx-014", "accountId": "demo-checking-001", "name": "Supermarket", "merchant": "Supermarket", "amount": 55, "date": "2026-10-26", "category": "Mercado", "pending": false, "currency": "USD" },
+    { "id": "d-tx-015", "accountId": "demo-checking-001", "name": "Fuel Station", "merchant": "Fuel Station", "amount": 42, "date": "2026-10-24", "category": "Transporte", "pending": false, "currency": "USD" },
+    { "id": "d-tx-016", "accountId": "demo-checking-001", "name": "ACME Payroll", "merchant": "ACME Payroll", "amount": -2400, "date": "2026-10-20", "category": "Renda", "pending": false, "currency": "USD" },
+    { "id": "d-tx-017", "accountId": "demo-checking-001", "name": "Apartment Rent", "merchant": "Apartment Rent", "amount": 1200, "date": "2026-10-15", "category": "Moradia", "pending": false, "currency": "USD" },
+    { "id": "d-tx-018", "accountId": "demo-credit-003", "name": "Restaurant", "merchant": "Restaurant", "amount": 56, "date": "2026-10-12", "category": "Alimentação fora", "pending": false, "currency": "USD" },
+    { "id": "d-tx-019", "accountId": "demo-credit-003", "name": "Streaming Service", "merchant": "Streaming Service", "amount": 15.99, "date": "2026-10-10", "category": "Assinaturas", "pending": false, "currency": "USD" },
+    { "id": "d-tx-020", "accountId": "demo-credit-003", "name": "Clothing Store", "merchant": "Clothing Store", "amount": 75, "date": "2026-10-08", "category": "Compras", "pending": false, "currency": "USD" },
+    { "id": "d-tx-021", "accountId": "demo-checking-001", "name": "Uber Trip", "merchant": "Uber", "amount": 18, "date": "2026-10-05", "category": "Transporte", "pending": false, "currency": "USD" }
+  ]
+}

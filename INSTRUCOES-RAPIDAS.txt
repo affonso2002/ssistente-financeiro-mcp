@@ -1,0 +1,20 @@
+COMPRA CONSCIENTE — PACOTE DO PROJETO
+
+1) Extraia o ZIP.
+2) Abra a pasta assistente-financeiro-mcp.
+3) Antes de publicar, siga docs/CONFIGURAR-MCP.md para conectar Pluggy e Plaid no Codex.
+4) Gere um Item Sandbox via get_sandbox_access_token (initial_products = transactions).
+5) Copie .env.example para .env e preencha suas chaves Sandbox + access_token.
+6) Execute: npm install
+7) Execute: npm run fetch:plaid
+8) Execute: npm run import:plaid
+9) Execute: npm run check:data
+10) Execute: npm run dev e teste o painel e o chat.
+11) Crie/refine o app no Lovable usando os prompts da pasta prompts/.
+12) No Lovable, abra Project settings → Git → GitHub e conecte a conta. O Lovable cria um repositório novo; ele começa privado, então altere a visibilidade para público no GitHub.
+13) Acrescente ao repositório sincronizado os documentos/scripts deste pacote, preservando o código que o Lovable gerou.
+14) Publique pelo botão Publish do Lovable e atualize os links reais no README.
+15) Adicione as evidências reais em docs/evidencias/ (sem chaves/tokens).
+16) Revise docs/CHECKLIST-ENTREGA.md.
+
+ATENÇÃO: src/data/bank-data.json começa com dados DEMONSTRATIVOS. Ainda não são dados consultados pela sua conta Plaid. Não entregue como integração testada sem substituir o JSON pela exportação Sandbox e capturar as evidências reais.
