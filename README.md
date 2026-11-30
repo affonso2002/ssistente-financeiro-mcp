@@ -161,6 +161,6 @@ Não use prints com `client_secret`, `access_token`, tokens de sessão ou inform
 
 ---
 
-**Autor:** `PREENCHER_COM_SEU_NOME`
+**Autor:** 'AFFONSO HENRIQUE CARREIRO ZARDO'
 
 **Projeto acadêmico:** Assistente financeiro com MCP — DIO
