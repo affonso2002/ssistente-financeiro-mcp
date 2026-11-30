@@ -161,6 +161,6 @@ Não use prints com `client_secret`, `access_token`, tokens de sessão ou inform
 
 ---
 
-**Autor:** 'AFFONSO HENRIQUE CARREIRO ZARDO'
+**Autor:** AFFONSO HENRIQUE CARREIRO ZARDO
 
 **Projeto acadêmico:** Assistente financeiro com MCP — DIO
